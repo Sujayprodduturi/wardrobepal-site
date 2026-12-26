@@ -163,6 +163,18 @@
     font-weight: 500;
   }
   footer a:hover { text-decoration: underline; }
+  .waitlist { margin-top: 44px; }
+  .waitlist-form { margin-top: 16px; }
+  .waitlist-form label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+  .waitlist-row { display: flex; flex-wrap: wrap; gap: 10px; }
+  .waitlist-row input {
+    flex: 1 1 220px; min-width: 0; min-height: 46px; padding: 0 14px;
+    border: 1px solid var(--line); border-radius: 14px;
+    font: inherit; font-size: 15px; background: var(--white); color: var(--ink);
+  }
+  .waitlist-row .btn { border: 0; cursor: pointer; font-family: inherit; }
+  .waitlist .waitlist-note { margin-top: 12px; font-size: 13.5px; color: var(--sub); }
+  .waitlist-note a { color: var(--ink); }
 </style>
 </head>
 <body>
@@ -193,7 +205,19 @@
         <p>Type or speak your plans. Ana suggests an outfit from your closet. Ask her to swap a piece or try a different look.</p>
       </article>
     </section>
-    <section aria-label="Support">
+    <section class="policy-section waitlist" id="notify" aria-labelledby="notify-title">
+      <h2 id="notify-title">What are you dressing for?</h2>
+      <p>We plan to launch WardrobePal free on iPhone in the US and UK in January. We will email you when it is out.</p>
+      <form class="waitlist-form" action="https://app.kit.com/forms/10382359/subscriptions" method="post">
+        <label for="waitlist-email">Email address</label>
+        <div class="waitlist-row">
+          <input id="waitlist-email" type="email" name="email_address" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">Notify me</button>
+        </div>
+      </form>
+      <p class="waitlist-note">Used only for launch news. Unsubscribe any time. <a href="./privacy">Privacy Policy</a></p>
+    </section>
+    <section id="support" aria-label="Support">
       <h2>Need help?</h2>
       <p>For sign-in, photo imports or account questions, <a href="mailto:sujayprodduturi26@gmail.com">email support</a>. Include your iPhone model, app version and what happened. Keep passwords, sign-in codes and personal photos private.</p>
     </section>
